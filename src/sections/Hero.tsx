@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown, ArrowUpRight, MapPin } from 'lucide-react'
 import { useVault } from '../context/VaultContext'
@@ -16,7 +17,7 @@ export function Hero() {
   return (
     <section className="relative flex min-h-dvh flex-col justify-between overflow-hidden bg-bg pt-28 md:pt-32">
       <motion.img
-        src="/images/hero.jpg"
+        src={assetPath('/images/hero.jpg')}
         alt="Athlete training under dramatic lighting inside IRONVAULT"
         initial={reduce ? { scale: 1 } : { scale: 1.08 }}
         animate={{ scale: 1 }}
@@ -31,7 +32,7 @@ export function Hero() {
       {/* Editorial vertical marker */}
       <div className="pointer-events-none absolute right-6 top-1/2 hidden -translate-y-1/2 items-center gap-4 lg:flex">
         <span className="font-mono text-[0.625rem] tracking-[0.25em] text-ink/60 [writing-mode:vertical-rl]">
-          MUMBAI · LOWER PAREL · EST. 2014
+          MUMBAI Â· LOWER PAREL Â· EST. 2014
         </span>
         <span className="h-20 w-px bg-lime/60" />
       </div>
@@ -39,7 +40,7 @@ export function Hero() {
       <div className="vault-container relative z-10 flex flex-1 flex-col justify-center py-12 md:py-16">
         <motion.div {...fadeUp(0.1)} className="mb-7 flex items-center gap-4">
           <span className="h-px w-10 bg-lime" />
-          <span className="eyebrow">PRIVATE PERFORMANCE CLUB · MUMBAI</span>
+          <span className="eyebrow">PRIVATE PERFORMANCE CLUB Â· MUMBAI</span>
         </motion.div>
 
         <h1 className="display max-w-[15ch] text-[clamp(3.75rem,11.5vw,11rem)]">
@@ -79,11 +80,11 @@ export function Hero() {
         <div className="vault-container flex flex-col gap-4 py-5 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-2 font-mono text-[0.625rem] tracking-[0.16em] text-muted">
             <MapPin className="h-3.5 w-3.5 text-lime" aria-hidden="true" />
-            LEVEL 3, THE VAULT COMPLEX · LOWER PAREL
+            LEVEL 3, THE VAULT COMPLEX Â· LOWER PAREL
           </div>
           <div className="flex items-center justify-between gap-6 sm:justify-end">
             <span className="font-mono text-[0.625rem] tracking-[0.16em] text-muted">
-              MON–FRI 05:30 – 23:00
+              MONâ€“FRI 05:30 â€“ 23:00
             </span>
             <a
               href="#stats"
@@ -109,3 +110,5 @@ export function Hero() {
     </section>
   )
 }
+
+

@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { CalendarDays, CheckCircle2, Trash2, Users } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
 import { Button } from '../components/Button'
@@ -39,7 +40,7 @@ export function BookNowPage() {
           </>
         }
         description="Review your locally saved demo bookings, start a new membership reservation or reserve a class seat."
-        image="/images/hero.jpg"
+        image={assetPath('/images/hero.jpg')}
         action={
           <div className="flex flex-wrap gap-3">
             <Button arrow onClick={() => openMembershipModal()}>
@@ -102,7 +103,7 @@ export function BookNowPage() {
                 <Reveal key={b.id} delay={i * 0.05} className="bg-surface p-6 sm:p-8">
                   <div className="mb-5 flex items-start justify-between gap-4">
                     <div>
-                      <p className="eyebrow mb-1">{b.id} · DEMO CONFIRMED</p>
+                      <p className="eyebrow mb-1">{b.id} Â· DEMO CONFIRMED</p>
                       <h3 className="display text-4xl">{b.planName} MEMBERSHIP</h3>
                     </div>
                     <CheckCircle2 className="h-6 w-6 shrink-0 text-lime" aria-hidden="true" />
@@ -164,7 +165,7 @@ export function BookNowPage() {
                         <span className="font-mono text-[0.5625rem] text-ink">{d.month}</span>
                       </span>
                       <div>
-                        <p className="eyebrow mb-1">{b.id} · SEAT RESERVED</p>
+                        <p className="eyebrow mb-1">{b.id} Â· SEAT RESERVED</p>
                         <h3 className="display text-3xl">{b.className}</h3>
                       </div>
                     </div>
@@ -225,3 +226,5 @@ function EmptyState({
     </div>
   )
 }
+
+

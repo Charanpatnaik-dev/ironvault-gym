@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { Award, CalendarDays, Quote } from 'lucide-react'
 import { Button } from '../components/Button'
 import { PageHero } from '../components/PageHero'
@@ -21,7 +22,7 @@ export function TrainersPage() {
           </>
         }
         description="Certified specialists who coach every set, correct every pattern and hold the standard."
-        image="/images/trainer-1.jpg"
+        image={assetPath('/images/trainer-1.jpg')}
       />
 
       <section className="vault-container py-20 md:py-28">
@@ -100,3 +101,5 @@ export function TrainersPage() {
     </>
   )
 }
+
+

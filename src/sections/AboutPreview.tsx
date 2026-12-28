@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { Button } from '../components/Button'
 import { Reveal } from '../components/Motion'
 import { SectionHead } from '../components/SectionHead'
@@ -11,7 +12,7 @@ const PILLARS = [
   {
     num: '02',
     title: 'COACHES, NOT ATTENDANTS',
-    copy: 'Every coach is certified, full-time and on the floor — never glued to a desk or a phone.',
+    copy: 'Every coach is certified, full-time and on the floor â€” never glued to a desk or a phone.',
   },
   {
     num: '03',
@@ -39,7 +40,7 @@ export function AboutPreview() {
         <Reveal className="relative lg:col-span-6">
           <div className="relative aspect-[4/5] overflow-hidden bg-surface-2">
             <img
-              src="/images/about.jpg"
+              src={assetPath('/images/about.jpg')}
               alt="Athlete training with free weights at IRONVAULT"
               loading="lazy"
               className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
@@ -59,7 +60,7 @@ export function AboutPreview() {
           <Reveal delay={0.1}>
             <p className="text-lg leading-relaxed text-ink/90 sm:text-xl">
               Most clubs sell access. We build an environment where serious work happens
-              consistently — one where the lighting is right, the plates are calibrated, the
+              consistently â€” one where the lighting is right, the plates are calibrated, the
               programming is deliberate, and nobody is in your way.
             </p>
             <p className="mt-5 text-sm leading-relaxed text-muted sm:text-base">
@@ -93,3 +94,5 @@ export function AboutPreview() {
     </section>
   )
 }
+
+

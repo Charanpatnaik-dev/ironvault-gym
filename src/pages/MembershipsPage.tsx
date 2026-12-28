@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { Check } from 'lucide-react'
 import { PageHero } from '../components/PageHero'
 import { Reveal } from '../components/Motion'
@@ -5,7 +6,7 @@ import { FinalCta } from '../sections/FinalCta'
 import { PlansSection } from '../sections/PlansSection'
 
 const STEPS = [
-  { n: '01', title: 'CHOOSE A TIER', copy: 'Starter, Pro or Elite — built around how seriously you train.' },
+  { n: '01', title: 'CHOOSE A TIER', copy: 'Starter, Pro or Elite â€” built around how seriously you train.' },
   { n: '02', title: 'SET YOUR TERM', copy: 'Pick 1, 3, 6 or 12 months and see dynamic pricing update instantly.' },
   { n: '03', title: 'ENTER DETAILS', copy: 'Add your name, contact info, start date and primary training goal.' },
   { n: '04', title: 'REVIEW & CONFIRM', copy: 'Check your summary and lock in a demo booking saved to this browser.' },
@@ -23,8 +24,8 @@ export function MembershipsPage() {
             <span className="text-lime">EARNED.</span>
           </>
         }
-        description="Three tiers. One standard. Select a plan to walk through our interactive booking flow — no payment required."
-        image="/images/facility-2.jpg"
+        description="Three tiers. One standard. Select a plan to walk through our interactive booking flow â€” no payment required."
+        image={assetPath('/images/facility-2.jpg')}
       />
 
       <PlansSection showComparison />
@@ -64,3 +65,5 @@ export function MembershipsPage() {
     </>
   )
 }
+
+

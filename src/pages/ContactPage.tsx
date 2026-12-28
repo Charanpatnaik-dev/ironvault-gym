@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import {
   CheckCircle2,
   Clock,
@@ -54,7 +55,7 @@ export function ContactPage() {
     window.setTimeout(() => {
       setSubmitting(false)
       setSent(true)
-      pushToast('Message recorded locally — our team will be in touch.', 'success')
+      pushToast('Message recorded locally â€” our team will be in touch.', 'success')
     }, 700)
   }
 
@@ -70,7 +71,7 @@ export function ContactPage() {
           </>
         }
         description="Questions about memberships, classes, corporate training or a private tour? Reach out directly."
-        image="/images/facility-5.jpg"
+        image={assetPath('/images/facility-5.jpg')}
       />
 
       <section className="vault-container py-20 md:py-28">
@@ -131,9 +132,9 @@ export function ContactPage() {
                   label: 'HOURS',
                   content: (
                     <>
-                      MON–FRI 05:30–23:00 · SAT 07:00–21:00
+                      MONâ€“FRI 05:30â€“23:00 Â· SAT 07:00â€“21:00
                       <br />
-                      SUN 08:00–18:00 · ELITE 24/7
+                      SUN 08:00â€“18:00 Â· ELITE 24/7
                     </>
                   ),
                 },
@@ -270,7 +271,7 @@ export function ContactPage() {
                     </div>
                     <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
                       <p className="font-mono text-[0.625rem] text-dim">
-                        DEMO FORM · STORED LOCALLY ONLY
+                        DEMO FORM Â· STORED LOCALLY ONLY
                       </p>
                       <Button type="submit" size="lg" disabled={submitting} arrow>
                         {submitting ? (
@@ -295,3 +296,5 @@ export function ContactPage() {
     </>
   )
 }
+
+

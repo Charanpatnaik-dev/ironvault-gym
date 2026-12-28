@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { CalendarDays, Clock, LayoutGrid, List, MapPin, User, Users } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
@@ -61,7 +62,7 @@ export function ClassesPage() {
           </>
         }
         description="Small-group sessions coached with intent. Pick a discipline, choose a slot and reserve your seat."
-        image="/images/class-hiit.jpg"
+        image={assetPath('/images/class-hiit.jpg')}
         action={
           <div className="flex items-center gap-3 border border-line-strong bg-bg/60 px-4 py-2.5 font-mono text-[0.625rem] tracking-[0.14em] text-muted">
             <span className="pulse-ring relative h-2 w-2 rounded-full" />
@@ -175,7 +176,7 @@ export function ClassesPage() {
             <div className="flex flex-wrap items-center gap-3">
               <p className="font-mono text-[0.6875rem] text-muted">
                 SHOWING {filtered.length} SESSION{filtered.length === 1 ? '' : 'S'}
-                {activeTrainer ? ` · COACH: ${activeTrainer.name}` : ''}
+                {activeTrainer ? ` Â· COACH: ${activeTrainer.name}` : ''}
               </p>
               <button
                 type="button"
@@ -391,3 +392,5 @@ export function ClassesPage() {
     </>
   )
 }
+
+

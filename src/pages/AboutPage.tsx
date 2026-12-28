@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { Reveal } from '../components/Motion'
 import { PageHero } from '../components/PageHero'
 import { SectionHead } from '../components/SectionHead'
@@ -27,7 +28,7 @@ export function AboutPage() {
           </>
         }
         description="IRONVAULT is not a fitness trend. It is a private performance facility built on consistency, coaching and respect for the work."
-        image="/images/about.jpg"
+        image={assetPath('/images/about.jpg')}
       />
 
       <Stats />
@@ -47,7 +48,7 @@ export function AboutPage() {
           <Reveal className="relative lg:col-span-5">
             <div className="aspect-[3/4] overflow-hidden bg-surface-2">
               <img
-                src="/images/facility-3.jpg"
+                src={assetPath('/images/facility-3.jpg')}
                 alt="IRONVAULT strength rack room"
                 loading="lazy"
                 className="h-full w-full object-cover"
@@ -68,7 +69,7 @@ export function AboutPage() {
                 Every decision at IRONVAULT is filtered through one question: does this make the
                 training better? That means commercial-grade equipment maintained daily, a capped
                 membership so the floor never bottlenecks, and coaches whose job is to make you
-                stronger — not to sell you a supplement.
+                stronger â€” not to sell you a supplement.
               </p>
             </Reveal>
             <Reveal delay={0.14}>
@@ -112,3 +113,5 @@ export function AboutPage() {
     </>
   )
 }
+
+

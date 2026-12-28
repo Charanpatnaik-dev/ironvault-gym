@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 export type PlanId = 'starter' | 'pro' | 'elite'
 
 export interface MembershipPlan {
@@ -69,7 +70,7 @@ export function calculateTotal(monthlyPrice: number, months: number, discount: n
 }
 
 export const formatINR = (amount: number) =>
-  `₹${amount.toLocaleString('en-IN')}`
+  `â‚¹${amount.toLocaleString('en-IN')}`
 
 export type ClassCategory =
   | 'Strength Training'
@@ -150,7 +151,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 6,
     difficulty: 'All Levels',
     room: 'THE PIT / A',
-    image: '/images/program-strength.jpg',
+    image: assetPath('/images/program-strength.jpg'),
     description: 'Progressive barbell work built around compound lifts, strict form, and measurable load increases.',
   },
   {
@@ -165,7 +166,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 4,
     difficulty: 'Intermediate',
     room: 'ENGINE ROOM',
-    image: '/images/program-hiit.jpg',
+    image: assetPath('/images/program-hiit.jpg'),
     description: 'Interval blocks of sled pushes, assault bike sprints and bodyweight conditioning for maximum output.',
   },
   {
@@ -180,7 +181,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 9,
     difficulty: 'Beginner',
     room: 'STUDIO 02',
-    image: '/images/program-yoga.jpg',
+    image: assetPath('/images/program-yoga.jpg'),
     description: 'Controlled mobility flow and breathwork to restore range of motion and sharpen recovery.',
   },
   {
@@ -195,7 +196,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 3,
     difficulty: 'Advanced',
     room: 'THE PIT / B',
-    image: '/images/class-crossfit.jpg',
+    image: assetPath('/images/class-crossfit.jpg'),
     description: 'High-intensity functional workouts scaled to your level, coached with precision under the clock.',
   },
   {
@@ -210,7 +211,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 7,
     difficulty: 'All Levels',
     room: 'RINGSIDE',
-    image: '/images/program-boxing.jpg',
+    image: assetPath('/images/program-boxing.jpg'),
     description: 'Footwork, combinations and heavy bag rounds. Technique first, intensity second.',
   },
   {
@@ -225,7 +226,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 8,
     difficulty: 'Intermediate',
     room: 'FUNCTIONAL BAY',
-    image: '/images/class-functional.jpg',
+    image: assetPath('/images/class-functional.jpg'),
     description: 'Kettlebells, cables and unilateral movement patterns built for real-world strength and stability.',
   },
   {
@@ -240,7 +241,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 5,
     difficulty: 'Intermediate',
     room: 'THE PIT / A',
-    image: '/images/program-strength.jpg',
+    image: assetPath('/images/program-strength.jpg'),
     description: 'A focused technical session on hinge mechanics, bracing and pulling strength.',
   },
   {
@@ -255,7 +256,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 11,
     difficulty: 'Advanced',
     room: 'ENGINE ROOM',
-    image: '/images/class-hiit.jpg',
+    image: assetPath('/images/class-hiit.jpg'),
     description: 'Short, brutal 40-minute conditioning block. Leave everything on the floor.',
   },
   {
@@ -270,7 +271,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 10,
     difficulty: 'Intermediate',
     room: 'STUDIO 02',
-    image: '/images/program-yoga.jpg',
+    image: assetPath('/images/program-yoga.jpg'),
     description: 'Strength-building vinyasa sequences with an emphasis on control and joint integrity.',
   },
   {
@@ -285,7 +286,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 6,
     difficulty: 'All Levels',
     room: 'THE PIT / B',
-    image: '/images/class-crossfit.jpg',
+    image: assetPath('/images/class-crossfit.jpg'),
     description: 'Partner-based functional conditioning with a competitive edge and zero ego.',
   },
   {
@@ -300,7 +301,7 @@ const CLASS_TEMPLATES: Array<{
     seats: 4,
     difficulty: 'Intermediate',
     room: 'RINGSIDE',
-    image: '/images/program-boxing.jpg',
+    image: assetPath('/images/program-boxing.jpg'),
     description: 'Controlled partner drills, defensive footwork and conditional bag circuits.',
   },
   {
@@ -315,8 +316,8 @@ const CLASS_TEMPLATES: Array<{
     seats: 12,
     difficulty: 'Beginner',
     room: 'FUNCTIONAL BAY',
-    image: '/images/class-functional.jpg',
-    description: 'Learn the fundamental patterns — squat, hinge, push, pull, carry — with expert coaching.',
+    image: assetPath('/images/class-functional.jpg'),
+    description: 'Learn the fundamental patterns â€” squat, hinge, push, pull, carry â€” with expert coaching.',
   },
 ]
 
@@ -356,7 +357,7 @@ export const TRAINERS: Trainer[] = [
     experience: '11 YRS',
     certifications: ['NSCA-CSCS', 'IPF COACH'],
     quote: 'Strength is not a hobby. It is a skill you earn one honest rep at a time.',
-    image: '/images/trainer-1.jpg',
+    image: assetPath('/images/trainer-1.jpg'),
     index: '01',
   },
   {
@@ -367,7 +368,7 @@ export const TRAINERS: Trainer[] = [
     experience: '8 YRS',
     certifications: ['ACE-CPT', 'PRE/POSTNATAL'],
     quote: 'Comfort is the enemy of adaptation. We train for the life outside these walls.',
-    image: '/images/trainer-2.jpg',
+    image: assetPath('/images/trainer-2.jpg'),
     index: '02',
   },
   {
@@ -378,7 +379,7 @@ export const TRAINERS: Trainer[] = [
     experience: '9 YRS',
     certifications: ['CF-L3', 'USAW-L2'],
     quote: 'The clock never lies. Neither does the barbell.',
-    image: '/images/trainer-3.jpg',
+    image: assetPath('/images/trainer-3.jpg'),
     index: '03',
   },
   {
@@ -389,7 +390,7 @@ export const TRAINERS: Trainer[] = [
     experience: '7 YRS',
     certifications: ['RYT-500', 'FRCms'],
     quote: 'Mobility is what lets you keep training for decades, not just seasons.',
-    image: '/images/trainer-4.jpg',
+    image: assetPath('/images/trainer-4.jpg'),
     index: '04',
   },
   {
@@ -400,7 +401,7 @@ export const TRAINERS: Trainer[] = [
     experience: '10 YRS',
     certifications: ['AIBA COACH', 'NASM-PES'],
     quote: 'Footwork first. Everything else is decoration until your base is solid.',
-    image: '/images/trainer-5.jpg',
+    image: assetPath('/images/trainer-5.jpg'),
     index: '05',
   },
   {
@@ -411,7 +412,7 @@ export const TRAINERS: Trainer[] = [
     experience: '6 YRS',
     certifications: ['NASM-CES', 'FMS-L2'],
     quote: 'Train the movement, not just the muscle. Your body is one system.',
-    image: '/images/trainer-6.jpg',
+    image: assetPath('/images/trainer-6.jpg'),
     index: '06',
   },
 ]
@@ -435,7 +436,7 @@ export const PROGRAMS: Program[] = [
     subtitle: 'Build real, transferable strength',
     description:
       'Periodized barbell programming, precise load tracking and a platform built for heavy work.',
-    image: '/images/program-strength.jpg',
+    image: assetPath('/images/program-strength.jpg'),
     category: 'Strength Training',
     tags: ['BARBELL', 'PROGRESSIVE OVERLOAD'],
   },
@@ -446,7 +447,7 @@ export const PROGRAMS: Program[] = [
     subtitle: 'Engineered to push your ceiling',
     description:
       'Sleds, bikes, rowers and intervals calibrated to improve work capacity without burning you out.',
-    image: '/images/program-hiit.jpg',
+    image: assetPath('/images/program-hiit.jpg'),
     category: 'HIIT',
     tags: ['METCON', 'ENDURANCE'],
   },
@@ -457,7 +458,7 @@ export const PROGRAMS: Program[] = [
     subtitle: 'Move better. Train longer.',
     description:
       'Structured mobility protocols and guided breathwork to keep your joints resilient under load.',
-    image: '/images/program-yoga.jpg',
+    image: assetPath('/images/program-yoga.jpg'),
     category: 'Yoga',
     tags: ['RECOVERY', 'CONTROL'],
   },
@@ -468,7 +469,7 @@ export const PROGRAMS: Program[] = [
     subtitle: 'Technique under pressure',
     description:
       'Boxing mechanics, footwork and bag work that sharpen reflexes and build relentless cardio.',
-    image: '/images/program-boxing.jpg',
+    image: assetPath('/images/program-boxing.jpg'),
     category: 'Boxing',
     tags: ['BOXING', 'AGILITY'],
   },
@@ -487,37 +488,37 @@ export const GALLERY: GalleryItem[] = [
     id: 'g1',
     title: 'THE MAIN FLOOR',
     category: 'TRAINING FLOOR',
-    image: '/images/facility-1.jpg',
+    image: assetPath('/images/facility-1.jpg'),
   },
   {
     id: 'g2',
     title: 'FREE WEIGHTS ARENA',
     category: 'STRENGTH',
-    image: '/images/facility-2.jpg',
+    image: assetPath('/images/facility-2.jpg'),
   },
   {
     id: 'g3',
     title: 'THE RACK ROOM',
     category: 'STRENGTH',
-    image: '/images/facility-3.jpg',
+    image: assetPath('/images/facility-3.jpg'),
   },
   {
     id: 'g4',
     title: 'CONDITIONING BAY',
     category: 'CARDIO',
-    image: '/images/facility-4.jpg',
+    image: assetPath('/images/facility-4.jpg'),
   },
   {
     id: 'g5',
     title: 'PRIVATE STUDIO',
     category: 'STUDIO',
-    image: '/images/facility-5.jpg',
+    image: assetPath('/images/facility-5.jpg'),
   },
   {
     id: 'g6',
     title: 'OLYMPIC PLATFORM',
     category: 'TRAINING FLOOR',
-    image: '/images/facility-6.jpg',
+    image: assetPath('/images/facility-6.jpg'),
   },
 ]
 
@@ -613,13 +614,13 @@ export const FAQS: FaqItem[] = [
     id: 'f7',
     question: 'What are the club operating hours?',
     answer:
-      'Monday to Friday: 5:30 AM – 11:00 PM. Saturday: 7:00 AM – 9:00 PM. Sunday: 8:00 AM – 6:00 PM. Elite members have 24/7 keycard access.',
+      'Monday to Friday: 5:30 AM â€“ 11:00 PM. Saturday: 7:00 AM â€“ 9:00 PM. Sunday: 8:00 AM â€“ 6:00 PM. Elite members have 24/7 keycard access.',
   },
   {
     id: 'f8',
     question: 'Is parking available on site?',
     answer:
-      'Yes — complimentary valet and covered basement parking are available for all members, plus secure bicycle storage near the main entrance.',
+      'Yes â€” complimentary valet and covered basement parking are available for all members, plus secure bicycle storage near the main entrance.',
   },
 ]
 
@@ -629,3 +630,4 @@ export const STATS = [
   { value: 140, suffix: '+', label: 'EQUIPMENT STATIONS', detail: 'Commercial grade' },
   { value: 12, suffix: '', label: 'YEARS OF EXCELLENCE', detail: 'Est. 2014' },
 ]
+

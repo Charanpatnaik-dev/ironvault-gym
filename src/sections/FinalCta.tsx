@@ -1,3 +1,4 @@
+﻿import { assetPath } from '../lib/assetPath';
 import { useVault } from '../context/VaultContext'
 import { Button } from '../components/Button'
 import { Reveal } from '../components/Motion'
@@ -8,7 +9,7 @@ export function FinalCta() {
   return (
     <section className="relative overflow-hidden border-t border-line py-24 md:py-36">
       <img
-        src="/images/cta.jpg"
+        src={assetPath('/images/cta.jpg')}
         alt=""
         aria-hidden="true"
         loading="lazy"
@@ -25,7 +26,7 @@ export function FinalCta() {
             <span className="text-lime">SELF STARTS HERE.</span>
           </h2>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-ink/75">
-            Book a session, pick your tier, reserve a class. The floor is ready — the only
+            Book a session, pick your tier, reserve a class. The floor is ready â€” the only
             variable is you.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -41,3 +42,5 @@ export function FinalCta() {
     </section>
   )
 }
+
+
